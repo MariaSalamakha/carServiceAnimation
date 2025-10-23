@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car service</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fauna+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="center">
+        <h1 class="header">Car service</h1>
+    </div>
+    <div class="center">
+    <div id="container">
+        <form>
+            <div class="displayRow">
+                <div class="inputData">
+                    <p>Costs of the materials</p>
+                    <span><input type="text" id="materials" placeholder="Costs of the materials">
+                    €</span>
+                </div>
+                <div class="inputData">
+                    <p>Costs of the components</p>
+                    <span><input type="text" id="components" placeholder="Costs of the components">
+                    €</span>
+                </div>
+                <div class="inputData">
+                    <p>Costs of work</p>
+                    <span><input type="text" id="work" placeholder="Costs of work">
+                    €</span>
+                </div>
+            </div>
+
+            <p class="center">Does a client have a discount with us?</p>
+
+            <button id="addDiscount">Add a discount</button>
+            
+            <select id="selectDiscount">
+                <option disabled>Select an option</option>
+                <option value="0.00">New client 0%</option>
+                <option value="0.02">Bronze client 2%</option>
+                <option value="0.05">Silver client 5%</option>
+                <option value="0.07">Golden client 7%</option>
+                <option value="0.10">VIP client 10%</option>
+            </select>
+    
+            <button id="btnCalculate">Calculate</button>
+        </form>
+
+    <div class="blockToPay">
+        <div id="TotalCostsToPay">
+            <p>Total sum to pay</p>
+            <span id="TotalSum"></span>
+            <span>€</span>
+        </div>
+        <div id="TotalDiscount">
+            <p>Total discount</p>
+            <span id="TotalDicountCosts"></span>
+            <span>€</span>
+        </div>
+        <div id="TotalCostsToPayWithDiscount">
+            <p>Total sum to pay with a discount</p>
+            <span id="TotalSumWithDiscount"></span>
+            <span>€</span>
+        </div>
+    </div>
+    </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>

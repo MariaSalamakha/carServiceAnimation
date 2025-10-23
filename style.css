@@ -1,0 +1,89 @@
+body {
+    background-image: url(CarOne.jpeg), linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,043));
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-image: -webkit-image-set();
+    width: 100%;
+    height: 87px;
+    background-blend-mode: overlay;
+}
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    background-color:rgba(76, 123, 139, 0.8);
+    width: 680px;
+    height: 600px;
+    border-radius: 40px;
+    color: #FBF5DD;      
+    padding: 20px;
+    margin: 20px;
+    
+}
+form{ 
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    width: 100%;
+    /*border: white 2px solid;*/
+}
+.inputData {
+    display: flex;
+    flex-direction: column;
+    margin: 7px;
+    flex: 1; 
+    background-color: #3D3D3D;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px 10px 35px 10px;
+    flex: 1;
+}
+input {
+    font-family: "Fauna One", serif;
+}
+.displayRow{
+    display: flex;
+}
+.center {
+    display: flex;
+    justify-content: center;
+}
+button{
+    background-color: rgb(221, 168, 83);
+    padding: 5px;
+    margin: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    font-family: "Fauna One", serif;
+}
+select{
+    padding: 5px;
+    border-radius: 20px;
+    font-family: "Fauna One", serif;
+}
+#selectDiscount {
+    display: none;
+}
+.blockToPay{
+    display: flex;
+}
+#TotalCostsToPay, #TotalDiscount, #TotalCostsToPayWithDiscount {
+    background-color: #3D3D3D;
+    color: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+h1{
+    color: #541690;
+    font-family: "Playfair Display SC", serif;
+    font-weight: 800;
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+p, span {
+    font-size: 17px;
+    font-family: "Fauna One", serif;
+}
